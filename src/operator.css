@@ -1,0 +1,229 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;700&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  background: linear-gradient(to right, #91C4C3, #80A1BA);
+  color: #333;
+  font-size: 14px;
+}
+
+/* Topbar */
+.topbar {
+  background: #34495e;
+  color: white;
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.logout-btn {
+  background: #CD2C58;
+  padding: 8px 15px;
+  border-radius: 6px;
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+/* Layout Grid (Două coloane) */
+
+.container {
+  max-width: 1200px;
+  margin: 30px auto;
+  padding: 0 15px;
+  display: grid;
+  grid-template-columns: 350px 800px;
+  gap: 25px;
+  align-items: stretch; 
+  justify-content: center;
+}
+
+
+.card {
+  background: #fff;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+  width: 100%;
+  display: flex;        
+  flex-direction: column;
+}
+
+.card h3 {
+  font-size: 20px;
+  margin-bottom: 20px;
+  color: #53629E;
+  border-bottom: 1px solid #eee;
+}
+
+/* Formulare */
+label { display: block; margin-top: 15px; font-weight: 500; }
+input, select, textarea {
+  width: 100%; padding: 10px; background: #f4f6f7;
+  border-radius: 6px; border: 1px solid #ddd; margin-top: 5px;
+}
+textarea { resize: vertical; min-height: 80px; }
+
+/* Butoane */
+.btn {
+  display: block;
+  width: 100%; 
+  padding: 12px; 
+  border-radius: 6px; 
+  border: none;
+  cursor: pointer; 
+  color: #fff; 
+  margin-top: 15px;
+
+  text-align: center;    
+  text-decoration: none; 
+  font-size: 14px;       
+}
+.btn-primary { background: #53629E; }
+.btn-secondary { background: #95a5a6; }
+.btn-del { color: #CD2C58; text-decoration: none; font-weight: bold; }
+.btn-search { width: auto; display: inline-block; padding: 10px 20px; margin-top: 0; }
+
+/* Tabel */
+table { 
+  width: 100%; 
+  border-collapse: collapse; 
+  margin-top: 10px;
+  table-layout: fixed; 
+}
+
+th, td { 
+  padding: 12px 10px; 
+  text-align: left; 
+  border-bottom: 1px solid #eee;
+  white-space: nowrap;      
+  overflow: hidden;         
+  text-overflow: ellipsis; 
+  max-width: 0; 
+}
+
+th { background: #f9f9f9; color: #53629E; }
+
+/* Cutia de statistici */
+.stats-box {
+  background: #f8f9fa;
+  padding: 20px;             
+  border-radius: 8px;       
+  margin-top: 25px;         
+  border-left: 5px solid #53629E; 
+  box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+/* Titlul statisticii */
+.stats-box h3 {
+  margin-top: 0;
+  margin-bottom: 15px;
+  font-size: 18px;
+  color: #2c3e50;
+  border-bottom: 1px solid #e1e4e8;
+  padding-bottom: 10px;
+}
+
+/* Lista propriu-zisă (<ul>) */
+.stats-box ul {
+  list-style-type: none; 
+  padding-left: 10px;   
+  margin: 0;
+}
+
+/* Fiecare rând din listă (<li>) */
+.stats-box li {
+  padding: 8px 0;             
+  border-bottom: 1px dashed #ccc; 
+  font-size: 15px;
+  color: #555;
+  display: flex;           
+  justify-content: space-between; 
+  max-width: 300px;          
+}
+
+/* Stil pentru numărul de apeluri (tag-ul <b>) */
+.stats-box li b {
+  color: #53629E;
+  background: #eef2ff;
+  padding: 2px 8px;
+  border-radius: 4px;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr; 
+  gap: 15px; 
+  margin-top: auto;
+}
+
+/* Tabel cu scroll */
+
+/* 1. Containerul tabelului */
+.table-scroll {
+    height: 200px; 
+    overflow-y: auto;  
+    overflow-x: auto;  
+    border: 1px solid #eee;
+    border-radius: 6px;
+    margin-top: 10px;
+}
+
+/* 2. Header-ul tabelului */
+.table-scroll th {
+    position: sticky; 
+    top: 0;
+    background-color: #f1f1f1; 
+    z-index: 10; 
+    box-shadow: 0 2px 2px -1px rgba(0, 0, 0, 0.1); 
+}
+
+.table-scroll::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+.table-scroll::-webkit-scrollbar-thumb {
+    background: #ccc;
+    border-radius: 4px;
+}
+
+/* Meniu navigare */
+.admin-nav {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+  background: #fff;
+  padding: 10px;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+.admin-nav a {
+  text-decoration: none;
+  color: #555;
+  padding: 10px 20px;
+  border-radius: 6px;
+  font-weight: 600;
+  transition: all 0.3s;
+  background: #f4f6f7;
+}
+
+.admin-nav a:hover {
+  background: #e2e6ea;
+}
+
+/* Stil pentru tab-ul activ */
+.admin-nav a.active {
+  background: #2c3e50;
+  color: #fff;
+}
+
